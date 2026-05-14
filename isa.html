@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мини сайт</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#444;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      height:300px;
+      background:linear-gradient(135deg,#4facfe,#00f2fe);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:auto;
+      padding:40px 20px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    button{
+      margin-top:15px;
+      padding:10px 20px;
+      border:none;
+      background:#0077ff;
+      color:white;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#005fd1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Мой Мини Сайт</h1>
+    <p>Простой современный HTML сайт</p>
+  </header>
+
+  <nav>
+    <a href="#">Главная</a>
+    <a href="#">О нас</a>
+    <a href="#">Услуги</a>
+    <a href="#">Контакты</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Добро пожаловать!</h1>
+      <p>Это красивый мини сайт на HTML + CSS</p>
+      <button onclick="showMessage()">Нажми меня</button>
+    </div>
+  </section>
+
+  <div class="container">
+    <h2 style="margin-bottom:20px;">Наши преимущества</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Быстро</h3>
+        <p>Сайт работает быстро и адаптивно.</p>
+      </div>
+
+      <div class="card">
+        <h3>Красиво</h3>
+        <p>Современный дизайн с анимациями.</p>
+      </div>
+
+      <div class="card">
+        <h3>Просто</h3>
+        <p>Легко редактировать и использовать.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Мой Мини Сайт</p>
+  </footer>
+
+  <script>
+    function showMessage(){
+      alert("Спасибо за посещение сайта!");
+    }
+  </script>
+
+</body>
+</html>
